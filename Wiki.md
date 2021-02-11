@@ -25,14 +25,13 @@ SB Components developed the Air Monitor HAT for Raspberry Pi an open-source port
 
 Choose Interfacing Options -> I2C ->yes 
 
-<img src="Images/en_i2c_all.png" />
-
+![](https://github.com/sbcshop/Air-Monitoring-HAT/blob/main/Images/en_i2c_all.png)
 
 * ``` sudo raspi-config ```
 
 Choose Interfacing Options -> Serial -> No -> Yes
 
-<img src="Images/en_serial_full.png" />
+https://github.com/sbcshop/Air-Monitoring-HAT/blob/main/Images/en_serial_full.png
 
 ## Testing
 
