@@ -43,7 +43,7 @@ https://github.com/sbcshop/Air-Monitoring-HAT/blob/main/Images/en_serial_full.pn
 
 Run GUI by running below command:
 
-``` python3 Air_monitoring_GUI.py ```
+``` python3 Air_Monitoring_GUI.py ```
 
 Select <b>COM port</b> from above GUI ("/dev/ttyS0" in case of default connection), 
 and click on the start button to start Real-Time data from the sensor.
